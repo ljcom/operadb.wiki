@@ -14,14 +14,17 @@ cd operadb
 
 2. Install dependencies and run:
 ```bash
-cd api
+cd nodes
 npm install
-npm run dev
+mongod --dbpath ~/data/db
+node server gateway
+node server worker
+node server api
 ```
 
 3. Optional: Run frontend UI
 ```bash
-cd ../explorer
+cd explorer
 npm install
 npm run dev
 ```
