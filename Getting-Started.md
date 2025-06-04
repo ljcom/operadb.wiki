@@ -73,11 +73,12 @@ Access the UI at: [http://localhost:5173](http://localhost:5173)
 ## 📂 Folder Structure (Simplified)
 
 ```
-/nodes/api      → API endpoints and logic
-/explorer       → Frontend UI (React + Vite)
 /nodes/gateway  → Modular schema definitions
 /nodes/worker   → Reducer functions (state processing)
+/nodes/api      → API endpoints and logic
 /nodes/tests    → Test scripts and tools
+
+/explorer       → Frontend UI (React + Vite)
 ```
 
 ---
@@ -87,7 +88,7 @@ Access the UI at: [http://localhost:5173](http://localhost:5173)
 Try running one of the built-in test scripts (example):
 
 ```bash
-node tests/5testCreateActor.js
+bash testall.sh
 ```
 
 Or access API manually via Postman/curl:
