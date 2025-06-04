@@ -73,11 +73,11 @@ Access the UI at: [http://localhost:5173](http://localhost:5173)
 ## 📂 Folder Structure (Simplified)
 
 ```
-/api            → API endpoints and logic
+/nodes/api      → API endpoints and logic
 /explorer       → Frontend UI (React + Vite)
-/schemas        → Modular schema definitions
-/reducers       → Reducer functions (state processing)
-/tests          → Test scripts and tools
+/nodes/gateway  → Modular schema definitions
+/nodes/worker   → Reducer functions (state processing)
+/nodes/tests    → Test scripts and tools
 ```
 
 ---
