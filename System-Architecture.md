@@ -17,29 +17,30 @@ OperaDB is built on an **event-driven**, **replayable**, and **modular architect
 ---
 
 ## 🗂 Architectural Layers
-+–––––––––––––+
-|        Frontend UI       |   ← React (Explorer)
-+–––––––––––––+
-|
+|        Frontend UI       |   ← React (Explorer)|
+|---------------------|-------------|
+
 v
-+–––––––––––––+
-|        API Layer         |   ← RESTful endpoints (Node.js/Express)
-+–––––––––––––+
-|
+
+|        API Layer         |   ← RESTful endpoints (Node.js/Express)|
+|---------------------|-------------|
+
 v
-+–––––––––––––+
-|  Event Dispatcher & Core |   ← Validates, routes, and stores events
-+–––––––––––––+
-|
+
+|  Event Dispatcher & Core |   ← Validates, routes, and stores events|
+|---------------------|-------------|
+
+
 v
-+–––––––––––––+
-|      Reducer Engine      |   ← Converts events to state snapshots
-+–––––––––––––+
-|
+
+|      Reducer Engine      |   ← Converts events to state snapshots|
+|---------------------|-------------|
+
+
 v
-+–––––––––––––+
-|     State Database       |   ← MongoDB / JSON store / vector DB
-+–––––––––––––+
+
+|     State Database       |   ← MongoDB / JSON store / vector DB|
+|---------------------|-------------|
 
 ---
 
@@ -63,3 +64,34 @@ The current representation of an entity, computed by replaying its event history
 ---
 
 ## 🌀 Data Flow
+User Action → API → Event Created → Stored → Reducer Runs → State Saved/Updated → UI Reflects State
+
+---
+
+## 🧩 Modularity & Plug-and-Play
+
+OperaDB is schema-first. This means:
+- New modules (like `coin`, `contract`, `asset`) can be added by writing schema + reducer only.
+- No need to write new database tables or REST routes.
+- Everything is versioned and namespaced by account.
+
+---
+
+## ⚙️ Deployment Options
+
+- 🌐 Can run in single-instance or multi-tenant mode
+- 🧪 Local development using `npm run dev`
+- 📦 Docker-based deployment (coming soon)
+- 🔗 Future: support for vector database integration (Weaviate / Milvus)
+
+---
+
+## 🔒 Security Model
+
+- Events can be validated with signatures
+- Actor permissions are verified before processing reducers
+- Optional: token/session-based authorization layer
+
+---
+
+> Next: Learn about [Core Concepts](./Core-Concepts) such as actors, events, reducers, and schemas in detail.
