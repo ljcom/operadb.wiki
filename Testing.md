@@ -9,13 +9,13 @@ This section covers how to test your OperaDB installation and simulate real-worl
 Navigate to the `/tests` folder and execute scripts using Node.js:
 
 ```bash
-node tests/5testCreateActor.js
+node tests/5CreateActor.js
 ```
 
 Example test scripts include:
-- `5testCreateActor.js` – test actor creation
-- `6testCoinFlow.js` – simulate coin issuance and transfer
-- `7testAssetLifecycle.js` – test asset creation and mutation
+- `5CreateActor.js` – test actor creation
+- `6CoinFlow.js` – simulate coin issuance and transfer
+- `7AssetLifecycle.js` – test asset creation and mutation
 
 ---
 
