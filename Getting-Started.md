@@ -40,7 +40,10 @@ npm install
 ### 3. Run Backend Server
 
 ```bash
-npm run dev
+mongod --dbpath ~/data/db
+node server gateway
+node server worker
+node server api
 ```
 
 - API will run at `http://localhost:3000/api`
