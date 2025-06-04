@@ -31,7 +31,7 @@ cd operadb
 ### 2. Install Backend Dependencies
 
 ```bash
-cd api
+cd nodes
 npm install
 ```
 
