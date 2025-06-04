@@ -17,30 +17,32 @@ OperaDB is built on an **event-driven**, **replayable**, and **modular architect
 ---
 
 ## 🗂 Architectural Layers
-|        Frontend UI       |   ← React (Explorer)|
-|---------------------|-------------|
 
-v
-
-|        API Layer         |   ← RESTful endpoints (Node.js/Express)|
-|---------------------|-------------|
-
-v
-
-|  Event Dispatcher & Core |   ← Validates, routes, and stores events|
-|---------------------|-------------|
-
-
-v
-
-|      Reducer Engine      |   ← Converts events to state snapshots|
-|---------------------|-------------|
-
-
-v
-
-|     State Database       |   ← MongoDB / JSON store / vector DB|
-|---------------------|-------------|
+```
++--------------------------+
+|        Frontend UI       |   ← React (Explorer)
++--------------------------+
+            |
+            v
++--------------------------+
+|        API Layer         |   ← RESTful endpoints (Node.js/Express)
++--------------------------+
+            |
+            v
++--------------------------+
+|  Event Dispatcher & Core |   ← Validates, routes, and stores events
++--------------------------+
+            |
+            v
++--------------------------+
+|      Reducer Engine      |   ← Converts events to state snapshots
++--------------------------+
+            |
+            v
++--------------------------+
+|     State Database       |   ← MongoDB / JSON store / vector DB
++--------------------------+
+```
 
 ---
 
@@ -64,7 +66,10 @@ The current representation of an entity, computed by replaying its event history
 ---
 
 ## 🌀 Data Flow
+
+```
 User Action → API → Event Created → Stored → Reducer Runs → State Saved/Updated → UI Reflects State
+```
 
 ---
 
