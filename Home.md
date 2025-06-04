@@ -16,6 +16,10 @@ Born from the *OperaHouse* framework, OperaDB combines modern event sourcing pri
 - 🧪 [Testing & Simulations](./Testing)
 - 🔐 [Security & Access](./Security)
 - 🚀 [Deployment Guide](./Deployment)
+- 🧭 [Consensus](./Consensus)
+- 📘 [Glossary](./Glossary)
+- 🤝 [Contributing](./Contributing)
+- ❓ [FAQ](./FAQ)
 
 ---
 
