@@ -56,7 +56,7 @@ node server api
 ### 1. Go to Frontend Directory
 
 ```bash
-cd ../explorer
+cd explorer
 npm install
 ```
 
