@@ -24,7 +24,9 @@ Example test scripts include:
 You can create tests by sending raw event JSON to the API:
 
 ```bash
-curl -X POST http://localhost:3000/api/event.submit      -H "Content-Type: application/json"      -d '{"type": "asset.create", "actor": "user:test", "data": { "assetId": "asset:x1", "qty": 100 }}'
+curl -X POST http://localhost:3000/api/event.submit      
+  -H "Content-Type: application/json"      
+  -d '{"type": "asset.create", "actor": "user:test", "data": { "assetId": "asset:x1", "qty": 100 }}'
 ```
 
 ---
